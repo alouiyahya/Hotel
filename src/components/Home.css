@@ -1,0 +1,55 @@
+.home{
+  height: 100vh;
+  width: 100%;
+
+  background-image: url("../assets/background1.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-overlay{
+  text-align: center;
+  color: white;
+  background: rgba(0,0,0,0.45);
+  padding: 60px;
+  border-radius: 15px;
+  backdrop-filter: blur(5px);
+}
+
+/* Title */
+.home h1{
+  font-size: 70px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+/* Paragraph */
+.home p{
+  font-size: 22px;
+  margin-bottom: 35px;
+  opacity: 0.9;
+}
+
+/* Button */
+.home button{
+  padding: 14px 35px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg,#c9a227,#f4d03f);
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.home button:hover{
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
