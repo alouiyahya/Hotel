@@ -1,16 +1,24 @@
-# React + Vite
+🏨 Hotel Booking Landing Page
+Had l-proji hoa wahed l-website dyal l-otilat (Hotel Directory) m-dévelop-i b React.js. L-hadaf menno hoa n-tbe9 l-mabadi' l-asasiya dyal React f bna' wahed l-interface li t-koun responsive w m-organisya mzyan.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Concepts Managed
+Had l-proji kiy-ghatti had l-maharat:
 
-Currently, two official plugins are available:
+React Router: Navigation bin l-pages (Home, Rooms, About, Contact) bla ma t-reloada l-page.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Functional Components: Khdma b l-components bach l-code ikoun reusable.
 
-## React Compiler
+Hooks (useState & useEffect): Bach n-managiw l-data dyal l-ghrof (rooms) w l-loading states.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Props Drilling & Composition: Passat l-data bin l-components b seha.
 
-## Expanding the ESLint configuration
+API Integration: Fetching dyal l-hotel data (rooms, prices, images) men local JSON aw external API.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🛠️ Tech Stack
+Library: React.js
+
+Routing: React Router DOM
+
+Styling: CSS3 (Flexbox / Grid)
+
+Icons: React Icons / FontAwesome
